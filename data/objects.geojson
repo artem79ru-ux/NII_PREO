@@ -1,0 +1,448 @@
+{
+  "type": "FeatureCollection",
+  "name": "preobrazhenskoye_symbolic_capital",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "preobrazhenskaya-square",
+        "number": "01",
+        "name": "Преображенская площадь",
+        "group": "Городские узлы",
+        "category": "Узел",
+        "color": "#1749BD",
+        "address": "Преображенская площадь",
+        "description": "Главный общественный и транспортный узел района. Здесь сходятся исторические оси Преображенского и современные городские потоки.",
+        "source_note": "Координата — OpenStreetMap / Nominatim.",
+        "sources": [
+          {
+            "label": "OpenStreetMap — площадь",
+            "url": "https://www.openstreetmap.org/node/9272767917"
+          },
+          {
+            "label": "Маршрут по Преображенскому — Узнай Москву",
+            "url": "https://um.mos.ru/routes/preobrazhenskiy-rayon-u-istokov-petrovskikh-reform/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7138248,
+          55.795793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "transfiguration-temple",
+        "number": "02",
+        "name": "Храм Преображения Господня",
+        "group": "История и религия",
+        "category": "История",
+        "color": "#985650",
+        "address": "Преображенская площадь, 9А",
+        "description": "Исторический храм села Преображенского. Первоначальное здание XVIII века было взорвано в 1964 году; нынешний храм воссоздан на историческом месте и освящен в 2015 году.",
+        "source_note": "Координата — OpenStreetMap / Nominatim.",
+        "sources": [
+          {
+            "label": "История храма — официальный сайт прихода",
+            "url": "https://hram-preobrajeniya.ru/khram/history/istoriya-khrama"
+          },
+          {
+            "label": "OpenStreetMap — храм",
+            "url": "https://www.openstreetmap.org/way/359586243"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7110704,
+          55.7955731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bukhvostov-monument",
+        "number": "03",
+        "name": "Памятник С. Л. Бухвостову",
+        "group": "История и религия",
+        "category": "История",
+        "color": "#985650",
+        "address": "Преображенская площадь, сквер",
+        "description": "Памятник первому гвардейцу Преображенского полка установлен в 2005 году. Скульптор — Вячеслав Клыков. Объект связывает современное общественное пространство с петровским пластом истории района.",
+        "source_note": "Координата — OpenStreetMap / Nominatim.",
+        "sources": [
+          {
+            "label": "Узнай Москву — памятник Бухвостову",
+            "url": "https://um.mos.ru/monuments/pervyy-russkiy-gvardeets-preobrazhenskogo-polka-bukhvostov-s-l/"
+          },
+          {
+            "label": "OpenStreetMap — памятник",
+            "url": "https://www.openstreetmap.org/node/1885446986"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7152335,
+          55.7955333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "old-believer-monastery",
+        "number": "04",
+        "name": "Преображенская старообрядческая община",
+        "group": "История и религия",
+        "category": "История",
+        "color": "#985650",
+        "address": "Преображенский Вал, 17Б",
+        "description": "Исторический комплекс старообрядческой общины — один из ключевых религиозных и культурных слоев Преображенского. Рядом сформировались монастырские и кладбищенские пространства.",
+        "source_note": "Координата — OSM-объект на территории комплекса; адрес комплекса проверен по открытым справочным материалам.",
+        "sources": [
+          {
+            "label": "Преображенский старообрядческий монастырь — Узнай Москву",
+            "url": "https://um.mos.ru/houses/preobrazhenskiy-staroobryadcheskiy-monastyr"
+          },
+          {
+            "label": "OpenStreetMap — церковь на территории комплекса",
+            "url": "https://www.openstreetmap.org/way/167427275"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7172838,
+          55.7933274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "preobrazhensky-market",
+        "number": "05",
+        "name": "Преображенский рынок",
+        "group": "Торговля и повседневность",
+        "category": "Повседневность",
+        "color": "#456376",
+        "address": "Преображенский Вал, 17",
+        "description": "Один из устойчивых центров повседневной активности района. Рынок появился в 1932 году на месте келий старообрядческого монастыря, продолжив торговую функцию территории в новом формате.",
+        "source_note": "Координата — OSM relation 15012605.",
+        "sources": [
+          {
+            "label": "OpenStreetMap — Преображенский рынок",
+            "url": "https://www.openstreetmap.org/relation/15012605"
+          },
+          {
+            "label": "Прогулка по местам наследия потешных полков — RUSSPASS",
+            "url": "https://mag.russpass.ru/rubric/pokazhi-moskvu/progulka-skvoz-veka"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7191892,
+          55.7932041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "preobrazhensky-cemetery",
+        "number": "06",
+        "name": "Преображенское кладбище",
+        "group": "История и религия",
+        "category": "История",
+        "color": "#985650",
+        "address": "Преображенский Вал",
+        "description": "Исторический некрополь, связанный с развитием старообрядческой общины и формированием особой религиозной топографии района.",
+        "source_note": "Координата — центр полигона кладбища в OpenStreetMap.",
+        "sources": [
+          {
+            "label": "OpenStreetMap — кладбище",
+            "url": "https://www.openstreetmap.org/relation/15012606"
+          },
+          {
+            "label": "Преображенский старообрядческий монастырь — Узнай Москву",
+            "url": "https://um.mos.ru/houses/preobrazhenskiy-staroobryadcheskiy-monastyr"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7211869,
+          55.7905694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nosov-mansion",
+        "number": "07",
+        "name": "Особняк В. Д. Носова",
+        "group": "Архитектура и промышленность",
+        "category": "Архитектура",
+        "color": "#456376",
+        "address": "Электрозаводская улица, 12, строение 1",
+        "description": "Деревянный особняк в стиле модерн, построенный в 1903 году по проекту Льва Кекушева для купца Василия Носова. Редкий для Москвы образец деревянного модерна.",
+        "source_note": "Координата — OSM way 52522888; адрес подтвержден городским и библиотечным справочниками.",
+        "sources": [
+          {
+            "label": "Историко-культурный комплекс «Особняк В. Д. Носова» — РГБМ",
+            "url": "https://rgub.ru/osobnyak_nosova"
+          },
+          {
+            "label": "Узнай Москву — Особняк Носова",
+            "url": "https://um.mos.ru/houses/osobnyak_nosova/"
+          },
+          {
+            "label": "OpenStreetMap — особняк",
+            "url": "https://www.openstreetmap.org/way/52522888"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7035968,
+          55.7852759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "elektrozavod",
+        "number": "08",
+        "name": "Электрозавод",
+        "group": "Архитектура и промышленность",
+        "category": "Индустрия",
+        "color": "#456376",
+        "address": "Площадь Журавлёва / территория Электрозавода",
+        "description": "Крупный промышленный комплекс, формировавший индустриальный образ района и его трудовую идентичность. Его территория и производственная история — важный пласт пространственной трансформации Преображенского.",
+        "source_note": "Координата — центр OSM relation 11962797.",
+        "sources": [
+          {
+            "label": "OpenStreetMap — Электрозавод",
+            "url": "https://www.openstreetmap.org/relation/11962797"
+          },
+          {
+            "label": "Узнай Москву — Московский электрозавод",
+            "url": "https://um.mos.ru/houses/moskovskiy-elektrozavod-im-v-v-kuybysheva/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7025482,
+          55.7871366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "palace-yauza",
+        "number": "09",
+        "name": "Дворец на Яузе / Введенский народный дом",
+        "group": "Культура и общественные функции",
+        "category": "Культура",
+        "color": "#1749BD",
+        "address": "Площадь Журавлёва, 1, строение 1",
+        "description": "Построен в 1903–1906 годах как Введенский народный дом — просветительский центр для рабочих. Позднее здание стало театром, Домом культуры МЭЛЗ и современной концертной площадкой.",
+        "source_note": "Координата — OSM way 52521802.",
+        "sources": [
+          {
+            "label": "«Дворец на Яузе» — Введенский народный дом, Узнай Москву",
+            "url": "https://um.mos.ru/houses/vvedenskiy_narodnyy_dom/"
+          },
+          {
+            "label": "OpenStreetMap — Дворец на Яузе",
+            "url": "https://www.openstreetmap.org/way/52521802"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7047004,
+          55.7840707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ilya-church",
+        "number": "10",
+        "name": "Храм Илии Пророка в Черкизове",
+        "group": "История и религия",
+        "category": "История",
+        "color": "#985650",
+        "address": "Большая Черкизовская улица, 17",
+        "description": "Один из древнейших храмов Москвы: история места восходит к XIV веку, каменное здание было сооружено в 1690 году. Храм и окружающий его некрополь сохраняют историческую память Черкизова.",
+        "source_note": "Координата — OSM way 52499760.",
+        "sources": [
+          {
+            "label": "Храм Илии Пророка в Черкизове — Узнай Москву",
+            "url": "https://um.mos.ru/houses/khram-ilii-proroka-vozdvizheniya-kresta-gospodnya-v-cherkizove/"
+          },
+          {
+            "label": "OpenStreetMap — храм",
+            "url": "https://www.openstreetmap.org/way/52499760"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7344046,
+          55.8002618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shitova-embankment",
+        "number": "11",
+        "name": "Набережная Шитова",
+        "group": "Природа и общественные пространства",
+        "category": "Природа",
+        "color": "#6C7022",
+        "address": "Набережная Шитова",
+        "description": "Благоустроенная набережная на западном берегу Черкизовского пруда. Вместе с дорожками парка формирует одну из главных прогулочных территорий исторического Черкизова.",
+        "source_note": "Координата — OSM way 1195030736; набережная расположена у Черкизовского пруда.",
+        "sources": [
+          {
+            "label": "5 вёрст — Черкизовский пруд, описание трассы",
+            "url": "https://5verst.ru/cherkizovsky/course/"
+          },
+          {
+            "label": "OpenStreetMap — набережная Шитова",
+            "url": "https://www.openstreetmap.org/way/1195030736"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7311539,
+          55.8009769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khapilo-square",
+        "number": "12",
+        "name": "Сквер «Царство мельника Хапило»",
+        "group": "Природа и общественные пространства",
+        "category": "Природа",
+        "color": "#6C7022",
+        "address": "Улица Преображенский Вал, 26",
+        "description": "Сквер со скульптурной композицией «Царство мельника Хапило», появившейся в 2008 году. Место напоминает о реке Хапиловке и большом Хапиловском пруде, существовавшем в этой части района.",
+        "source_note": "Координата — здание по адресу 26, рядом со сквером; точка обозначает локальность, а не отдельную скульптуру.",
+        "sources": [
+          {
+            "label": "Царство мельника Хапило — Узнай Москву",
+            "url": "https://um.mos.ru/monuments/tsarstvo-melnika-khapilo"
+          },
+          {
+            "label": "OpenStreetMap — адрес 26, Преображенский Вал",
+            "url": "https://www.openstreetmap.org/way/411110378"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7153635,
+          55.7888346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cherkizovsky-pond",
+        "number": "13",
+        "name": "Черкизовский пруд",
+        "group": "Природа и общественные пространства",
+        "category": "Природа",
+        "color": "#6C7022",
+        "address": "Черкизовский парк, набережная Шитова",
+        "description": "Водный центр исторического Черкизова, расположенный между набережной Шитова и Черкизовским парком. Пруд формирует протяженную прогулочную территорию и выступает одним из наиболее узнаваемых природных символов этой части района.",
+        "source_note": "Координата рассчитана по опубликованным координатам Черкизовского пруда (55°48′12″ с. ш., 37°43′50″ в. д.); точка показывает водоем в целом.",
+        "sources": [
+          {
+            "label": "Черкизовский пруд — справочные сведения и координаты",
+            "url": "https://waterresources.ru/vodohranilische/cherkizovskiy-prud/"
+          },
+          {
+            "label": "5 вёрст — прогулочная трасса вокруг пруда",
+            "url": "https://5verst.ru/cherkizovsky/course/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.730556,
+          55.803333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rzd-arena",
+        "number": "14",
+        "name": "РЖД Арена / стадион «Локомотив»",
+        "group": "Спорт и городские функции",
+        "category": "Спорт",
+        "color": "#1749BD",
+        "address": "Большая Черкизовская улица, 125, строение 1",
+        "description": "Крупный спортивный комплекс и домашняя арена футбольного клуба «Локомотив». Стадион — важный современный символ Черкизова и пример того, как ментальный образ Преображенского может выходить за пределы формальной административной границы.",
+        "source_note": "Координата по архитектурной карточке объекта; адрес подтвержден официальным сайтом РЖД Арены.",
+        "sources": [
+          {
+            "label": "РЖД Арена — официальный сайт и адрес",
+            "url": "https://rzdarena.ru/contacts/"
+          },
+          {
+            "label": "Стадион «РЖД Арена» — Archi.ru, координаты и описание",
+            "url": "https://archi.ru/projects/russia/10152/futbolnyi-stadion-rzhd-arena"
+          },
+          {
+            "label": "ФК «Локомотив» — экскурсии и схема территории",
+            "url": "https://www.fclm.ru/tours/"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7411782,
+          55.8035706
+        ]
+      }
+    }
+  ]
+}
